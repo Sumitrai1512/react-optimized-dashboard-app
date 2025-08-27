@@ -1,0 +1,93 @@
+/* General App Layout */
+.App {
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Grid Layout */
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+/* User List Styling */
+.user-list {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-list h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.user-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-list li {
+  padding: 10px;
+  margin-bottom: 5px;
+  background: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.user-list li:hover {
+  background: #e6f2ff;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 15px;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.pagination button:hover {
+  background: #007bff;
+  color: white;
+}
+
+.pagination .active {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+/* User Details Card */
+.user-details {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.user-details h2 {
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.user-details p {
+  margin: 8px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
